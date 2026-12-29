@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundary Wallah / Laundary Mart</title>
+</head>
+<body>
+<h1>Laundary Wallah / Laundary Mart</h1>
+<p>We are a leading provider of laundry services, offering convenient and efficient solutions for all your laundry needs. Our team of experienced professionals is dedicated to delivering high-quality results, ensuring your clothes are clean, fresh, and well-cared for.</p>
+<p>At Laundary Wallah / Laundary Mart, we understand the importance of time and convenience. That's why we offer flexible pickup and delivery options, allowing you to schedule your laundry</p>
+<img src="/laundary.jpeg" alt="Laundary Wallah / Laundary Mart" width="600">
+<p><strong>Our Services</strong></p>
+<ul>
+    <li>Wash and Fold</li>
+    <li>Dry Cleaning</li>
+    <li>Ironing and Pressing</li>
+    <li>Stain Removal</li>
+    <li>Specialty Garment Care</li>
+</ul>
+<p><strong>Price List</strong></p>
+<table border="1">
+    <tr>
+        <th>Service</th>
+        <th>Price</th>
+    </tr>
+    <tr>
+        <td>Wash and Fold</td>
+        <td>$1.50 per pound</td>
+    </tr>
+    <tr>
+        <td>Dry Cleaning</td>
+        <td>$5.00 per item</td>
+    </tr>
+    <tr>
+        <td>Ironing and Pressing</td>
+        <td>$2.00 per item</td>
+    </tr>
+    <tr>
+        <td>Stain Removal</td>
+        <td>$3.00 per item</td>
+    </tr>
+    <tr>
+        <td>Specialty Garment Care</td>
+        <td>Varies based on garment type</td>
+    </tr>
+</table>
+<p><strong>Operating Hours</strong></p>
+<p>Monday to Saturday: 8:00 AM - 8:00 PM</p>
+<p>Sunday: 10:00 AM - 6:00 PM</p>   
+<p><strong>Book Now</strong></p>
+<form action="submit_form.php" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" name="phone" required><br><br>
+    
+    <label for="service">Select Service:</label>
+    <select id="service" name="service" required>
+        <option value="">--Please choose an option--</option>
+        <option value="wash_fold">Wash and Fold</option>
+        <option value="dry_cleaning">Dry Cleaning</option>
+        <option value="ironing_pressing">Ironing and Pressing</option>
+        <option value="stain_removal">Stain Removal</option>
+        <option value="specialty_garment_care">Specialty Garment Care</option>
+    </select><br><br>
+    
+    <label for="pickup_date">Pickup Date:</label>
+    <input type="date" id="pickup_date" name="pickup_date" required><br><br>
+    
+    <input type="submit" value="Submit">
+
+<p><strong>Contact Us</strong></p>
+<p>For inquiries or to schedule a pickup, please contact us at:</p>
+<p>Email: <b>info@laundarywallah.com</b></p>  
+</body>
+</html>
